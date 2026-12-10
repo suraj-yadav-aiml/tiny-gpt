@@ -8,11 +8,13 @@ It includes character and positional embeddings, causal multi-head self-attentio
 
 ## How to run
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run the following commands from the project folder. The project uses Python 3.12, as specified in `.python-version`.
+Install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), then follow the steps below. The project uses Python 3.12, as specified in `.python-version`.
 
 ### 1. Set up the project
 
 ```sh
+git clone https://github.com/suraj-yadav-aiml/tiny-gpt.git
+cd tiny-gpt
 uv sync
 ```
 
