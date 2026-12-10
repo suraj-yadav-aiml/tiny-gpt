@@ -1,0 +1,30 @@
+[project]
+name = "tiny-gpt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Suraj Yadav", email = "qwertypad7612@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.14.1",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+tiny-gpt = "tiny_gpt:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+# Specify the package source for PyTorch
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+# Official PyTorch CUDA 12.6 package index
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
